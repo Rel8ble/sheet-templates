@@ -20,6 +20,7 @@ https://rel8ble.github.io/sheet-templates/cleaning-business-tracker/
 https://rel8ble.github.io/sheet-templates/client-project-time-tracker/
 https://rel8ble.github.io/sheet-templates/college-529-savings-planner/
 https://rel8ble.github.io/sheet-templates/compound-interest-calculator/
+https://rel8ble.github.io/sheet-templates/content-creator-income-tracker/
 https://rel8ble.github.io/sheet-templates/debt-snowball-tracker/
 https://rel8ble.github.io/sheet-templates/dividend-income-tracker/
 https://rel8ble.github.io/sheet-templates/mileage-log-tracker/
