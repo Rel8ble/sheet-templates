@@ -154,6 +154,9 @@ def main():
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    key = open(os.path.join(HERE, "indexnow-key.txt")).read().strip()
+    open(os.path.join(OUT, f"{key}.txt"), "w").write(key)
+    open(os.path.join(HERE, "urls.txt"), "w").write("\n".join(urls))
     print("pages", len(items))
 
 
