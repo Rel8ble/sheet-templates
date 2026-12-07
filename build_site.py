@@ -58,6 +58,7 @@ def page(title, desc, canonical, body, extra_head=""):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
+<meta name="google-site-verification" content="4WwiRJm_PpmF1oBSZ95_xVMR-8oN9wcHsjrx37MdrRE" />
 <style>{CSS}</style>{extra_head}</head><body>
 <header><div class="wrap"><a href="{BASE}/"><b>{SITE}</b></a> &nbsp;|&nbsp; Google Sheets templates that do the math for you</div></header>
 <main class="wrap">{body}</main>
