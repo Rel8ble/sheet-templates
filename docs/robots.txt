@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rel8ble.github.io/sheet-templates/sitemap.xml
