@@ -1,4 +1,5 @@
 https://rel8ble.github.io/sheet-templates/
+https://rel8ble.github.io/sheet-templates/goal-planner-2027/
 https://rel8ble.github.io/sheet-templates/401k-contribution-calculator/
 https://rel8ble.github.io/sheet-templates/52-week-savings-challenge/
 https://rel8ble.github.io/sheet-templates/affiliate-marketing-tracker/
@@ -19,6 +20,7 @@ https://rel8ble.github.io/sheet-templates/christmas-gift-budget-tracker/
 https://rel8ble.github.io/sheet-templates/cleaning-business-tracker/
 https://rel8ble.github.io/sheet-templates/client-project-time-tracker/
 https://rel8ble.github.io/sheet-templates/college-529-savings-planner/
+https://rel8ble.github.io/sheet-templates/gpa-grade-calculator/
 https://rel8ble.github.io/sheet-templates/compound-interest-calculator/
 https://rel8ble.github.io/sheet-templates/content-creator-income-tracker/
 https://rel8ble.github.io/sheet-templates/couples-budget-planner/
@@ -33,6 +35,14 @@ https://rel8ble.github.io/sheet-templates/event-budget-planner/
 https://rel8ble.github.io/sheet-templates/fire-retirement-calculator/
 https://rel8ble.github.io/sheet-templates/forex-trading-journal/
 https://rel8ble.github.io/sheet-templates/freelance-invoice-tracker/
+https://rel8ble.github.io/sheet-templates/freelance-rate-calculator/
+https://rel8ble.github.io/sheet-templates/futures-day-trading-journal/
+https://rel8ble.github.io/sheet-templates/garden-planting-planner/
+https://rel8ble.github.io/sheet-templates/gig-driver-earnings-tracker/
+https://rel8ble.github.io/sheet-templates/golf-score-handicap-tracker/
+https://rel8ble.github.io/sheet-templates/habit-tracker-2027/
+https://rel8ble.github.io/sheet-templates/home-inventory-insurance-list/
+https://rel8ble.github.io/sheet-templates/home-renovation-budget/
 https://rel8ble.github.io/sheet-templates/mileage-log-tracker/
 https://rel8ble.github.io/sheet-templates/net-worth-tracker/
 https://rel8ble.github.io/sheet-templates/options-wheel-tracker/
