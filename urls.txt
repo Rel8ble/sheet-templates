@@ -43,6 +43,15 @@ https://rel8ble.github.io/sheet-templates/golf-score-handicap-tracker/
 https://rel8ble.github.io/sheet-templates/habit-tracker-2027/
 https://rel8ble.github.io/sheet-templates/home-inventory-insurance-list/
 https://rel8ble.github.io/sheet-templates/home-renovation-budget/
+https://rel8ble.github.io/sheet-templates/house-down-payment-savings-planner/
+https://rel8ble.github.io/sheet-templates/house-flip-calculator/
+https://rel8ble.github.io/sheet-templates/insurance-policy-organizer/
+https://rel8ble.github.io/sheet-templates/job-application-tracker/
+https://rel8ble.github.io/sheet-templates/kids-allowance-tracker/
+https://rel8ble.github.io/sheet-templates/lawn-care-business-tracker/
+https://rel8ble.github.io/sheet-templates/loan-amortization-schedule/
+https://rel8ble.github.io/sheet-templates/macro-calorie-tracker/
+https://rel8ble.github.io/sheet-templates/meal-planner-grocery-list/
 https://rel8ble.github.io/sheet-templates/mileage-log-tracker/
 https://rel8ble.github.io/sheet-templates/net-worth-tracker/
 https://rel8ble.github.io/sheet-templates/options-wheel-tracker/
