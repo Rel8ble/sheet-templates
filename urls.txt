@@ -66,5 +66,15 @@ https://rel8ble.github.io/sheet-templates/podcast-episode-planner/
 https://rel8ble.github.io/sheet-templates/portfolio-rebalancing-calculator/
 https://rel8ble.github.io/sheet-templates/position-size-risk-calculator/
 https://rel8ble.github.io/sheet-templates/print-on-demand-profit-tracker/
+https://rel8ble.github.io/sheet-templates/property-maintenance-log/
+https://rel8ble.github.io/sheet-templates/purchase-order-tracker/
+https://rel8ble.github.io/sheet-templates/reading-log-book-tracker/
+https://rel8ble.github.io/sheet-templates/real-estate-agent-commission-tracker/
+https://rel8ble.github.io/sheet-templates/rent-vs-buy-calculator/
 https://rel8ble.github.io/sheet-templates/rental-property-tracker/
 https://rel8ble.github.io/sheet-templates/reseller-inventory-profit-tracker/
+https://rel8ble.github.io/sheet-templates/restaurant-food-cost-calculator/
+https://rel8ble.github.io/sheet-templates/running-training-log/
+https://rel8ble.github.io/sheet-templates/sales-crm-pipeline/
+https://rel8ble.github.io/sheet-templates/salon-stylist-income-tracker/
+https://rel8ble.github.io/sheet-templates/self-employed-tax-deduction-tracker/
