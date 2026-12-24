@@ -78,3 +78,13 @@ https://rel8ble.github.io/sheet-templates/running-training-log/
 https://rel8ble.github.io/sheet-templates/sales-crm-pipeline/
 https://rel8ble.github.io/sheet-templates/salon-stylist-income-tracker/
 https://rel8ble.github.io/sheet-templates/self-employed-tax-deduction-tracker/
+https://rel8ble.github.io/sheet-templates/side-hustle-income-tracker/
+https://rel8ble.github.io/sheet-templates/sinking-funds-savings-tracker/
+https://rel8ble.github.io/sheet-templates/small-business-bookkeeping/
+https://rel8ble.github.io/sheet-templates/small-business-inventory-tracker/
+https://rel8ble.github.io/sheet-templates/sneaker-resale-tracker/
+https://rel8ble.github.io/sheet-templates/social-media-content-calendar/
+https://rel8ble.github.io/sheet-templates/sports-card-collection-tracker/
+https://rel8ble.github.io/sheet-templates/sports-league-standings-tracker/
+https://rel8ble.github.io/sheet-templates/student-loan-payoff-calculator/
+https://rel8ble.github.io/sheet-templates/study-planner-exam-schedule/
