@@ -88,3 +88,13 @@ https://rel8ble.github.io/sheet-templates/sports-card-collection-tracker/
 https://rel8ble.github.io/sheet-templates/sports-league-standings-tracker/
 https://rel8ble.github.io/sheet-templates/student-loan-payoff-calculator/
 https://rel8ble.github.io/sheet-templates/study-planner-exam-schedule/
+https://rel8ble.github.io/sheet-templates/subscription-tracker/
+https://rel8ble.github.io/sheet-templates/teacher-gradebook/
+https://rel8ble.github.io/sheet-templates/time-blocking-daily-planner/
+https://rel8ble.github.io/sheet-templates/travel-points-miles-tracker/
+https://rel8ble.github.io/sheet-templates/trucking-owner-operator-tracker/
+https://rel8ble.github.io/sheet-templates/tutoring-business-tracker/
+https://rel8ble.github.io/sheet-templates/vacation-trip-planner-budget/
+https://rel8ble.github.io/sheet-templates/wedding-budget-planner/
+https://rel8ble.github.io/sheet-templates/weight-loss-tracker/
+https://rel8ble.github.io/sheet-templates/workout-progress-tracker/
